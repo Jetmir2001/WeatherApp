@@ -1,0 +1,116 @@
+ body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  color: white;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  transition: background 0.5s ease;
+}
+
+/* layout */
+.app {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  animation: fadeIn 0.6s ease;
+}
+
+/* header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* search */
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+}
+
+button {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: none;
+  background: #007aff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* glass */
+.glass {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* weather */
+.current-weather {
+  text-align: center;
+}
+
+.weather-icon {
+  width: 100px;
+}
+
+.temp {
+  font-size: 60px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+/* favorites */
+#favoritesList {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.favorite-item {
+  background: rgba(255,255,255,0.1);
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* forecast */
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.forecast-card {
+  background: rgba(255,255,255,0.08);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.forecast-card:hover {
+  transform: translateY(-8px) scale(1.05);
+}
+
+/* animation */
+@keyframes fadeIn {
+  from {opacity:0; transform:translateY(10px);}
+  to {opacity:1; transform:translateY(0);}
+}

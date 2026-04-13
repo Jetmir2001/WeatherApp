@@ -1,0 +1,53 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WeatherPro+</title>
+  <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1> WeatherPro+</h1>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search city...">
+      <button id="searchBtn">Search</button>
+    </div>
+  </header>
+
+  <!-- STATUS -->
+  <p id="status"></p>
+
+  <!-- CURRENT WEATHER -->
+  <section class="current-weather glass">
+    <h2 id="city">--</h2>
+    <img id="weatherIcon" class="weather-icon" src="">
+    <p class="temp" id="temp">--°C</p>
+    <p id="desc">---</p>
+
+    <div class="details">
+      <span>💧 <span id="humidity"></span></span>
+      <span>🌬 <span id="wind"></span></span>
+    </div>
+
+    <button id="favBtn">⭐ Save</button>
+  </section>
+
+  <!-- FAVORITES -->
+  <section class="favorites glass">
+    <h3>Favorites</h3>
+    <div id="favoritesList"></div>
+  </section>
+
+  <!-- FORECAST -->
+  <section class="forecast" id="forecast"></section>
+
+</div>
+
+<script src="weather.js"></script>
+</body>
+</html>
